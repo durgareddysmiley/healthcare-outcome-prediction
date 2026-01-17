@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+statsmodels
+shap
+xgboost
+streamlit
+plotly
+nbformat
+ipykernel
+ipython
+miceforest

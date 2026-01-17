@@ -1,0 +1,4 @@
+Test,Statistic,p-value,Effect Size (Cramer's V),Conclusion,Effect Size (Cohen's d),Assumptions,Effect Size (Eta-sq)
+Chi-Squared (Treatment vs Outcome),524.1961514449795,1.4867980959910608e-114,0.5119551501083759,Significant,,,
+T-test (Age vs Outcome),11.751786153723176,7.00211302147986e-31,,Significant,-0.568387903844554,"Normality: 0.001, 0.010; Levene: 0.658",
+ANOVA (Systolic BP vs Treatment Type),2.0244425260482286,0.13233839562186742,,Not Significant,,,0.002023381378807021

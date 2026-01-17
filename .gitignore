@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+data/healthcare_data.csv
+data/healthcare_data_cleaned.csv
